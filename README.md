@@ -1185,6 +1185,7 @@
 | [1513-number-of-substrings-with-only-1s](https://github.com/harsh56845/leetcode-solutions/tree/main/1513-number-of-substrings-with-only-1s/) | Medium |
 | [1598-crawler-log-folder](https://github.com/harsh56845/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harsh56845/leetcode-solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1678-goal-parser-interpretation](https://github.com/harsh56845/leetcode-solutions/tree/master/1678-goal-parser-interpretation) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harsh56845/leetcode-solutions/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/harsh56845/leetcode-solutions/tree/main/1758-minimum-changes-to-make-alternating-binary-string/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/harsh56845/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
