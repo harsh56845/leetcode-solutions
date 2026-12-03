@@ -88,6 +88,7 @@
 | [0792-number-of-matching-subsequences](https://github.com/harsh56845/leetcode-solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0806-number-of-lines-to-write-string](https://github.com/harsh56845/leetcode-solutions/tree/main/0806-number-of-lines-to-write-string/) | Easy |
 | [0812-largest-triangle-area](https://github.com/harsh56845/leetcode-solutions/tree/main/0812-largest-triangle-area/) | Easy |
+| [0819-most-common-word](https://github.com/harsh56845/leetcode-solutions/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/harsh56845/leetcode-solutions/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0832-flipping-an-image](https://github.com/harsh56845/leetcode-solutions/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/harsh56845/leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
@@ -395,6 +396,7 @@
 | [0169-majority-element](https://github.com/harsh56845/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/harsh56845/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/harsh56845/leetcode-solutions/tree/main/0594-longest-harmonious-subsequence/) | Easy |
+| [0819-most-common-word](https://github.com/harsh56845/leetcode-solutions/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/harsh56845/leetcode-solutions/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/harsh56845/leetcode-solutions/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/harsh56845/leetcode-solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
@@ -660,6 +662,7 @@
 | [0705-design-hashset](https://github.com/harsh56845/leetcode-solutions/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/harsh56845/leetcode-solutions/tree/main/0706-design-hashmap/) | Easy |
 | [0792-number-of-matching-subsequences](https://github.com/harsh56845/leetcode-solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
+| [0819-most-common-word](https://github.com/harsh56845/leetcode-solutions/tree/master/0819-most-common-word) |
 | [0874-walking-robot-simulation](https://github.com/harsh56845/leetcode-solutions/tree/main/0874-walking-robot-simulation/) | Medium |
 | [0884-uncommon-words-from-two-sentences](https://github.com/harsh56845/leetcode-solutions/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/harsh56845/leetcode-solutions/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
@@ -1163,6 +1166,7 @@
 | [0792-number-of-matching-subsequences](https://github.com/harsh56845/leetcode-solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0796-rotate-string](https://github.com/harsh56845/leetcode-solutions/tree/main/0796-rotate-string/) | Easy |
 | [0806-number-of-lines-to-write-string](https://github.com/harsh56845/leetcode-solutions/tree/main/0806-number-of-lines-to-write-string/) | Easy |
+| [0819-most-common-word](https://github.com/harsh56845/leetcode-solutions/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/harsh56845/leetcode-solutions/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0856-score-of-parentheses](https://github.com/harsh56845/leetcode-solutions/tree/master/0856-score-of-parentheses) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/harsh56845/leetcode-solutions/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
