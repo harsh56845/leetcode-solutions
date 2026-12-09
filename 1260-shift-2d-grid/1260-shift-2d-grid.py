@@ -13,8 +13,8 @@ class Solution(object):
                 i += 1
                 j -= 1
 
-        shift(0, n - 1)
-        shift(0, k - 1)
-        shift(k, n - 1)
+        shift(0,n - 1)
+        shift(0,k - 1)
+        shift(k,n - 1)
         
         return grid
