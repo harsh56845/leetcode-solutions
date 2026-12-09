@@ -108,6 +108,7 @@
 | [1046-last-stone-weight](https://github.com/harsh56845/leetcode-solutions/tree/master/1046-last-stone-weight) |
 | [1089-duplicate-zeros](https://github.com/harsh56845/leetcode-solutions/tree/main/1089-duplicate-zeros/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/harsh56845/leetcode-solutions/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
+| [1260-shift-2d-grid](https://github.com/harsh56845/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [1266-minimum-time-visiting-all-points](https://github.com/harsh56845/leetcode-solutions/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/harsh56845/leetcode-solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/harsh56845/leetcode-solutions/tree/main/1287-element-appearing-more-than-25-in-sorted-array/) | Easy |
@@ -867,6 +868,7 @@
 | [0085-maximal-rectangle](https://github.com/harsh56845/leetcode-solutions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0832-flipping-an-image](https://github.com/harsh56845/leetcode-solutions/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/harsh56845/leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
+| [1260-shift-2d-grid](https://github.com/harsh56845/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/harsh56845/leetcode-solutions/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/harsh56845/leetcode-solutions/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/harsh56845/leetcode-solutions/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
@@ -987,6 +989,7 @@
 | [0832-flipping-an-image](https://github.com/harsh56845/leetcode-solutions/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/harsh56845/leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
 | [0874-walking-robot-simulation](https://github.com/harsh56845/leetcode-solutions/tree/main/0874-walking-robot-simulation/) | Medium |
+| [1260-shift-2d-grid](https://github.com/harsh56845/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/harsh56845/leetcode-solutions/tree/main/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/) | Medium |
 | [1518-water-bottles](https://github.com/harsh56845/leetcode-solutions/tree/main/1518-water-bottles/) | Easy |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/harsh56845/leetcode-solutions/tree/main/1680-concatenation-of-consecutive-binary-numbers/) | Medium |
