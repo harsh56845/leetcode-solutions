@@ -836,6 +836,7 @@
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/harsh56845/leetcode-solutions/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/harsh56845/leetcode-solutions/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/harsh56845/leetcode-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3099-harshad-number](https://github.com/harsh56845/leetcode-solutions/tree/master/3099-harshad-number) |
 | [3100-water-bottles-ii](https://github.com/harsh56845/leetcode-solutions/tree/main/3100-water-bottles-ii/) | Medium |
 | [3280-convert-date-to-binary](https://github.com/harsh56845/leetcode-solutions/tree/main/3280-convert-date-to-binary/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/harsh56845/leetcode-solutions/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
