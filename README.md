@@ -147,6 +147,7 @@
 | [1848-minimum-distance-to-the-target-element](https://github.com/harsh56845/leetcode-solutions/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/harsh56845/leetcode-solutions/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [1861-rotating-the-box](https://github.com/harsh56845/leetcode-solutions/tree/main/1861-rotating-the-box/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/harsh56845/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1975-maximum-matrix-sum](https://github.com/harsh56845/leetcode-solutions/tree/main/1975-maximum-matrix-sum/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harsh56845/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1980-find-unique-binary-string](https://github.com/harsh56845/leetcode-solutions/tree/main/1980-find-unique-binary-string/) | Medium |
@@ -1210,6 +1211,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/harsh56845/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [1927-sum-game](https://github.com/harsh56845/leetcode-solutions/tree/master/1927-sum-game) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/harsh56845/leetcode-solutions/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/harsh56845/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/harsh56845/leetcode-solutions/tree/main/1963-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/harsh56845/leetcode-solutions/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/harsh56845/leetcode-solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -1343,6 +1345,7 @@
 | [1813-sentence-similarity-iii](https://github.com/harsh56845/leetcode-solutions/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/harsh56845/leetcode-solutions/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [1861-rotating-the-box](https://github.com/harsh56845/leetcode-solutions/tree/main/1861-rotating-the-box/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/harsh56845/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/harsh56845/leetcode-solutions/tree/main/1963-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/harsh56845/leetcode-solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2109-adding-spaces-to-a-string](https://github.com/harsh56845/leetcode-solutions/tree/main/2109-adding-spaces-to-a-string/) | Medium |
