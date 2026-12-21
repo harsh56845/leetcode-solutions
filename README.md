@@ -123,6 +123,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harsh56845/leetcode-solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1390-four-divisors](https://github.com/harsh56845/leetcode-solutions/tree/main/1390-four-divisors/) | Medium |
 | [1394-find-lucky-integer-in-an-array](https://github.com/harsh56845/leetcode-solutions/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/harsh56845/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/harsh56845/leetcode-solutions/tree/main/1437-check-if-all-1s-are-at-least-length-k-places-away/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/harsh56845/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/harsh56845/leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
